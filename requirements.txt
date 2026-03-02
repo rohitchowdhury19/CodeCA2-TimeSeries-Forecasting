@@ -1,0 +1,7 @@
+Codepandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+Install using:
+Codepip install -r requirements.txt
